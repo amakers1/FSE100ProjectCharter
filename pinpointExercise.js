@@ -271,7 +271,6 @@ function drawGUIPinpoint() {
 	textSize(19);
 	fill(secondaryColor);
 	noStroke();
-<<<<<<< HEAD
 	fill(primaryColor)
 	text("For this game you will need to use your space bar ", width/6, 280);
 	textAlign(CENTER, CENTER);
@@ -352,10 +351,6 @@ function drawGUIPinpoint() {
 	fill(primaryColor)
 	text("Good luck!", width/6, 585);
 	
-=======
-	textLeading(30);
-	text(howToPlayText, width/6 - 178, textHeightY);
->>>>>>> 547ce3460e284bc4595c9a92540b4047aed17828
 
 	if (!pinpointStart) {
 		// draw start button
